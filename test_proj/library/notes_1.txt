@@ -1,0 +1,300 @@
+>>> from library.utils import attach_generic
+>>> attach_generic(Book, Tag, name='tags')                                           attach_generic
+<function attach_generic at 0x105e32980>
+>>> attach_generic(Author, Tag, name='author_tags')
+>>> author1 = Author.objects.first()
+>>> author1
+<Author: Orwell (автор)>
+>>> author1.author_tags                                           from library.utils import attach_generic                                                                                     attach_generic(Author, Tag, name='author_tags')                                                                attach_generic(Book, Tag, name='tags')                                                         author1 = Author.objects.first()
+>>> author1)                                                                   dir(a
+['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_column_name_clashes', '_check_composite_pk', '_check_constraints', '_check_db_table_comment', '_check_default_pk', '_check_field_name_clashes', '_check_fields', '_check_id_field', '_check_indexes', '_check_local_fields', '_check_long_column_names', '_check_m2m_through_same_relationship', '_check_managers', '_check_model', '_check_model_name_db_lookup_clashes', '_check_ordering', '_check_property_name_related_field_accessor_clashes', '_check_single_primary_key', '_check_swappable', '_check_unique_together', '_do_insert', '_do_update', '_get_FIELD_display', '_get_expr_references', '_get_field_expression_map', '_get_next_or_previous_by_FIELD', '_get_next_or_previous_in_order', '_get_pk_val', '_get_unique_checks', '_is_pk_set', '_meta', '_parse_save_params', '_perform_date_checks', '_perform_unique_checks', '_prepare_related_fields_for_save', '_save_parents', '_save_table', '_set_pk_val', '_state', '_validate_force_insert', 'adelete', 'arefresh_from_db', 'asave', 'bio', 'books', 'check', 'clean', 'clean_fields', 'date_error_message', 'delete', 'from_db', 'full_clean', 'get_constraints', 'get_deferred_fields', 'id', 'objects', 'pk', 'prepare_database_save', 'rating', 'refresh_from_db', 'save', 'save_base', 'serializable_value', 'unique_error_message', 'user', 'user_id', 'validate_constraints', 'validate_unique']
+>>>
+KeyboardInterrupt
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> from library.utils import attach_generic
+>>> author1 = Author.objects.first()
+>>> attach_generic(Author, Tag, name='author_tags')
+Added relation: Author.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>                                           uthor1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags)                                          dir(a
+['__class__', '__copy__', '__deepcopy__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_backend_specific_checks', '_check_choices', '_check_clashes', '_check_db_comment', '_check_db_default', '_check_db_index', '_check_deprecation_details', '_check_field_name', '_check_generic_foreign_key_existence', '_check_null_allowed_for_primary_keys', '_check_referencing_to_swapped_model', '_check_related_name_is_valid', '_check_related_query_name_is_valid', '_check_relation_model_exists', '_check_to_fields_composite_pk', '_check_to_fields_exist', '_check_unique_target', '_check_validators', '_choices', '_choices_is_value', '_clear_cached_class_lookups', '_db_default_expression', '_db_tablespace', '_description', '_error_messages', '_get_default', '_get_lookup', '_get_path_info_with_parent', '_is_matching_generic_foreign_key', '_limit_choices_to', '_related_name', '_related_query_name', '_unique', '_unregister_class_lookup', '_unregister_instance_lookup', '_unregister_lookup', '_validators', '_verbose_name', 'auto_created', 'auto_creation_counter', 'blank', 'bulk_related_objects', 'cache_name', 'cached_col', 'cast_db_type', 'check', 'choices', 'class_lookups', 'clean', 'clone', 'content_type_field_name', 'contribute_to_class', 'contribute_to_related_class', 'creation_counter', 'db_check', 'db_column', 'db_comment', 'db_default', 'db_index', 'db_parameters', 'db_returning', 'db_tablespace', 'db_type', 'db_type_parameters', 'db_type_suffix', 'deconstruct', 'default', 'default_error_messages', 'default_validators', 'delete_cached_value', 'description', 'descriptor_class', 'do_related_class', 'editable', 'empty_strings_allowed', 'empty_values', 'error_messages', 'flatchoices', 'for_concrete_model', 'foreign_related_fields', 'formfield', 'forward_related_accessor_class', 'from_fields', 'generated', 'get_attname', 'get_attname_column', 'get_cache_name', 'get_cached_value', 'get_choices', 'get_class_lookups', 'get_col', 'get_content_type', 'get_db_converters', 'get_db_prep_save', 'get_db_prep_value', 'get_default', 'get_extra_descriptor_filter', 'get_extra_restriction', 'get_filter_kwargs_for_object', 'get_foreign_related_value', 'get_forward_related_filter', 'get_instance_lookups', 'get_instance_value_for_fields', 'get_internal_type', 'get_joining_columns', 'get_joining_fields', 'get_limit_choices_to', 'get_local_related_value', 'get_lookup', 'get_lookups', 'get_path_info', 'get_pk_value_on_save', 'get_prep_value', 'get_reverse_joining_columns', 'get_reverse_joining_fields', 'get_reverse_path_info', 'get_reverse_related_filter', 'get_transform', 'has_db_default', 'has_default', 'help_text', 'hidden', 'is_cached', 'is_relation', 'local_related_fields', 'many_to_many', 'many_to_one', 'max_length', 'merge_dicts', 'mti_inherited', 'name', 'non_db_attrs', 'null', 'object_id_field_name', 'one_to_many', 'one_to_one', 'path_infos', 'pre_save', 'primary_key', 'register_class_lookup', 'register_instance_lookup', 'register_lookup', 'rel_class', 'rel_db_type', 'related_accessor_class', 'related_fields', 'related_model', 'related_query_name', 'remote_field', 'requires_unique_target', 'resolve_related_fields', 'reverse_path_infos', 'reverse_related_fields', 'run_validators', 'save_form_data', 'select_format', 'serialize', 'set_attributes_from_name', 'set_attributes_from_rel', 'set_cached_value', 'slice_expression', 'swappable', 'swappable_setting', 'system_check_deprecated_details', 'system_check_removed_details', 'target_field', 'to_fields', 'to_python', 'unique', 'unique_for_date', 'unique_for_month', 'unique_for_year', 'validate', 'validators', 'value_from_object', 'value_to_string', 'verbose_name']
+>>> dir(author1.author_tags)
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags.get_queryset()
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags                                           rel = attach_generic(Author, Tag, name='author_tags')
+Added relation: Author.author_tags
+>>> rel
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> from django.contrib.author_tags = GenericRelation('library.Tag',related_query_name='author')
+>>> author_tags
+>>> author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> from library import utils
+Added relation: Book.tags_set
+Added relation: Author.tags_set
+>>> from library.models import Author, Book
+>>> author1 = Author.objects.first()
+>>> author1
+<Author: Orwell (автор)>
+>>> author1.tags_set
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.tags_set.all()
+>>> author1.tags_set.all()                                           from library import utils
+>>> from library import utils
+>>> from library import utils                                           author1.tags_set
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.tags_set.all()                                           from library import utils
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> from library import utils
+Added relation: Book.tags_set
+Added relation: Author.tags_set
+>>> author1 = Author.objects.first()
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+                                                    author1 = Author.objects.first()                                                                           from library.utils import get_tags
+Added relation: Book.tags_set
+Added relation: Author.tags_set
+>>> get_tags(author1)
+<QuerySet [<Tag: Awesome author - Orwell (автор)>]>
+>>> get_tags(author1)
+<QuerySet [<Tag: Awesome author - Orwell (автор)>, <Tag: Another tag - Orwell (автор)>]>
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> get_tags(author1)
+>>> Book.horrors()
+>>> Book.horrors
+<library.models.HorrorBookManager object at 0x103f1c200>
+>>> Book.horrors.all()
+<QuerySet [<Book: 1984 - Orwell (автор)>]>
+>>> Book.objects.all()
+<QuerySet [<Book: 1984 - Orwell (автор)>]>
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> Book.horrors.all()
+<QuerySet []>
+>>> author = Author.objects.first()
+>>> author.bio = ''
+>>> author.save()
+>>> author.save()                                           Book.horrors.all()
+<QuerySet [<Book: 1984 - Orwell (автор)>]>
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> Category.objects.all()
+<QuerySet [<Category: Fiction>, <Category: Horror>, <Category: horror>]>
+>>> author = Author.objects.first()
+>>> book1 = Book.objects.first()
+>>> from datetime import date
+>>> from datetime import date                                           book2 = Book.objects.create(title='Title of', author=author, published_date=date(1990, 6, 6))
+>>> book1
+<Book: 1984 - Orwell (автор)>
+>>> book2
+>>> f_ct = Tag.objects.first()
+>>> f_ct
+<Tag: fantasy - 1984 - Orwell (автор)>
+>>> f_ct.content_object
+<Book: 1984 - Orwell (автор)>
+>>> f_ct.content_object
+>>> l_ct = Tag.objects.last()
+>>> l_ct.content_object
+<Author: Orwell (автор)>
+>>> l_ct.object_id
+1
+>>> l_ct.object_id                                           f_ct
+<Tag: fantasy - 1984 - Orwell (автор)>
+>>> f_ct.object_id
+1
+>>> f_ct.content_type
+<ContentType: Library | book>
+>>> l_ct.content_type
+<ContentType: Library | author>
+>>> book1.refresh_from_db()
+>>> dir(book1)
+['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_column_name_clashes', '_check_composite_pk', '_check_constraints', '_check_db_table_comment', '_check_default_pk', '_check_field_name_clashes', '_check_fields', '_check_id_field', '_check_indexes', '_check_local_fields', '_check_long_column_names', '_check_m2m_through_same_relationship', '_check_managers', '_check_model', '_check_model_name_db_lookup_clashes', '_check_ordering', '_check_property_name_related_field_accessor_clashes', '_check_single_primary_key', '_check_swappable', '_check_unique_together', '_do_insert', '_do_update', '_get_FIELD_display', '_get_expr_references', '_get_field_expression_map', '_get_next_or_previous_by_FIELD', '_get_next_or_previous_in_order', '_get_pk_val', '_get_unique_checks', '_is_pk_set', '_meta', '_parse_save_params', '_perform_date_checks', '_perform_unique_checks', '_prefetched_objects_cache', '_prepare_related_fields_for_save', '_save_parents', '_save_table', '_set_pk_val', '_state', '_validate_force_insert', 'adelete', 'arefresh_from_db', 'asave', 'author', 'author_id', 'bookcategory_set', 'categories', 'check', 'clean', 'clean_fields', 'date_error_message', 'delete', 'from_db', 'full_clean', 'get_constraints', 'get_deferred_fields', 'get_next_by_published_date', 'get_previous_by_published_date', 'horrors', 'id', 'objects', 'pk', 'prepare_database_save', 'published_date', 'refresh_from_db', 'save', 'save_base', 'serializable_value', 'title', 'unique_error_message', 'validate_constraints', 'validate_unique']
+>>> Tag.objects.filter(name__icontains='fantacy')
+<QuerySet []>
+filter(name__icontains='fantasy')
+<QuerySet [<Tag: fantasy - 1984 - Orwell (автор)>]>
+filter(name__icontains='fantasy')[0].book
+Traceback (most recent call last):
+AttributeError: 'Tag' object has no attribute 'books'
+.objects.filter(name__icontains='fantasy')[0].content_object
+<Book: 1984 - Orwell (автор)>
+>>> Tadir(book1)
+['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_column_name_clashes', '_check_composite_pk', '_check_constraints', '_check_db_table_comment', '_check_default_pk', '_check_field_name_clashes', '_check_fields', '_check_id_field', '_check_indexes', '_check_local_fields', '_check_long_column_names', '_check_m2m_through_same_relationship', '_check_managers', '_check_model', '_check_model_name_db_lookup_clashes', '_check_ordering', '_check_property_name_related_field_accessor_clashes', '_check_single_primary_key', '_check_swappable', '_check_unique_together', '_do_insert', '_do_update', '_get_FIELD_display', '_get_expr_references', '_get_field_expression_map', '_get_next_or_previous_by_FIELD', '_get_next_or_previous_in_order', '_get_pk_val', '_get_unique_checks', '_is_pk_set', '_meta', '_parse_save_params', '_perform_date_checks', '_perform_unique_checks', '_prefetched_objects_cache', '_prepare_related_fields_for_save', '_save_parents', '_save_table', '_set_pk_val', '_state', '_validate_force_insert', 'adelete', 'arefresh_from_db', 'asave', 'author', 'author_id', 'bookcategory_set', 'categories', 'check', 'clean', 'clean_fields', 'date_error_message', 'delete', 'from_db', 'full_clean', 'get_constraints', 'get_deferred_fields', 'get_next_by_published_date', 'get_previous_by_published_date', 'horrors', 'id', 'objects', 'pk', 'prepare_database_save', 'published_date', 'refresh_from_db', 'save', 'save_base', 'serializable_value', 'title', 'unique_error_message', 'validate_constraints', 'validate_unique']
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> book1 = Book.objects.first()
+>>> book1
+<Book: 1984 - Orwell (автор)>
+>>> dir(book1)
+['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_column_name_clashes', '_check_composite_pk', '_check_constraints', '_check_db_table_comment', '_check_default_pk', '_check_field_name_clashes', '_check_fields', '_check_id_field', '_check_indexes', '_check_local_fields', '_check_long_column_names', '_check_m2m_through_same_relationship', '_check_managers', '_check_model', '_check_model_name_db_lookup_clashes', '_check_ordering', '_check_property_name_related_field_accessor_clashes', '_check_single_primary_key', '_check_swappable', '_check_unique_together', '_do_insert', '_do_update', '_get_FIELD_display', '_get_expr_references', '_get_field_expression_map', '_get_next_or_previous_by_FIELD', '_get_next_or_previous_in_order', '_get_pk_val', '_get_unique_checks', '_is_pk_set', '_meta', '_parse_save_params', '_perform_date_checks', '_perform_unique_checks', '_prepare_related_fields_for_save', '_save_parents', '_save_table', '_set_pk_val', '_state', '_validate_force_insert', 'adelete', 'arefresh_from_db', 'asave', 'author', 'author_id', 'bookcategory_set', 'categories', 'check', 'clean', 'clean_fields', 'date_error_message', 'delete', 'from_db', 'full_clean', 'get_constraints', 'get_deferred_fields', 'get_next_by_published_date', 'get_previous_by_published_date', 'horrors', 'id', 'objects', 'pk', 'prepare_database_save', 'published_date', 'refresh_from_db', 'save', 'save_base', 'serializable_value', 'title', 'unique_error_message', 'validate_constraints', 'validate_unique']
+>>> dir(book1)                                           dir(     )
+['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_column_name_clashes', '_check_composite_pk', '_check_constraints', '_check_db_table_comment', '_check_default_pk', '_check_field_name_clashes', '_check_fields', '_check_id_field', '_check_indexes', '_check_local_fields', '_check_long_column_names', '_check_m2m_through_same_relationship', '_check_managers', '_check_model', '_check_model_name_db_lookup_clashes', '_check_ordering', '_check_property_name_related_field_accessor_clashes', '_check_single_primary_key', '_check_swappable', '_check_unique_together', '_do_insert', '_do_update', '_get_FIELD_display', '_get_expr_references', '_get_field_expression_map', '_get_next_or_previous_by_FIELD', '_get_next_or_previous_in_order', '_get_pk_val', '_get_unique_checks', '_is_pk_set', '_meta', '_parse_save_params', '_perform_date_checks', '_perform_unique_checks', '_prepare_related_fields_for_save', '_save_parents', '_save_table', '_set_pk_val', '_state', '_validate_force_insert', 'adelete', 'arefresh_from_db', 'asave', 'author', 'author_id', 'bookcategory_set', 'categories', 'check', 'clean', 'clean_fields', 'date_error_message', 'delete', 'from_db', 'full_clean', 'get_constraints', 'get_deferred_fields', 'get_next_by_published_date', 'get_previous_by_published_date', 'horrors', 'id', 'objects', 'pk', 'prepare_database_save', 'published_date', 'refresh_from_db', 'save', 'save_base', 'serializable_value', 'title', 'unique_error_message', 'validate_constraints', 'validate_unique']
+>>> book1
+<Book: 1984 - Orwell (автор)>
+>>> book1                                               Tag.objects.filter(name__icontains='fantasy')[0].content_object
+<Book: 1984 - Orwell (автор)>
+>>> Tag.objects.filter(name__icontains='fantasy')[0].content_object
+<Book: 1984 - Orwell (автор)>
+>>> Tag.objects.filter(name__icontains='fantasy')[0].content_object
+>>> Tag.objects.filter(name__icontains='fantasy')[0].content_object
+>>> book1
+<Book: 1984 - Orwell (автор)>
+>>> book1.id
+1
+>>> book1
+>>> book2 = Book.objects.last()
+>>> book2.id
+3
+>>> Tag.objects.filter(name__icontains='fantasy')[0].content_object
+<Book: Title of - Orwell (автор)>
+>>> Tag.objects.filter(name__icontains='fantasy')[0].content_object
+<Book: 1984 - Orwell (автор)>
+>>> Book.objects.get(id=1)
+<Book: 1984 - Orwell (автор)>
+>>> Book.objects.get(id=1)                                            Tag.objects.filter(name__icontains='fantasy')[0].content_object
+<Book: 1984 - Orwell (автор)>
+>>> Tag.objects.filter(name__icontains='fantasy')[0].content_object
+<Task: Test via psql>
+>>> Tag.objects.filter(name__icontains='fantasy')[0].object_id
+1
+>>> Tag.objects.filter(name__icontains='fantasy')[0].content_type
+<ContentType: Tasks | task>
+>>> ContentType.objects.all()
+<QuerySet [<ContentType: Administration | log entry>, <ContentType: Authentication and Authorization | permission>, <ContentType: Authentication and Authorization | group>, <ContentType: Content Types | content type>, <ContentType: Sessions | session>, <ContentType: Tasks | task>, <ContentType: Tasks | Адреса для платежів>, <ContentType: Categories | category>, <ContentType: Accounts | Користувач>, <ContentType: Accounts | Адреса для платежів>, <ContentType: global>, <ContentType: Library | category>, <ContentType: Library | author>, <ContentType: Library | book>, <ContentType: Library | book category>, <ContentType: Library | dynamic link>, <ContentType: Library | tag>]>
+>>> ContentType.objects.filter(model='category')
+<QuerySet [<ContentType: Categories | category>, <ContentType: Library | category>]>
+bjects.filter(model='category', app_label='categories')
+<QuerySet [<ContentType: Categories | category>]>
+>> ContentTtg_ct = Cpe.objects.filter(model='category', app_label='categories')
+633;A>>> tg_ct
+<QuerySet [<ContentType: Categories | category>]>   Tag.objects.filter(name__icontains='fantasy')[0].content_type
+<ContentType: Tasks | task>
+>>> test_tag = Tag.objects.filter(name__icontains='fantasy')[0]
+>>> test_tag.content_type
+<ContentType: Tasks | task>
+>>> tg_ct
+<QuerySet [<ContentType: Categories | category>]>
+>>> tg_ct = tg_ct.first()
+>>> tg_ct
+<ContentType: Categories | category>
+>>> tg_ct = tg_ct.first()                            est_tag.content_type = tg_ct
+>>> test_tag.save()
+>>>
+KeyboardInterrupt
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> from library.utils import attach_generic
+>>> attach_generic(Book, Tag, name='tags')                                           attach_generic
+<function attach_generic at 0x105e32980>
+>>> attach_generic(Author, Tag, name='author_tags')
+>>> author1 = Author.objects.first()
+>>> author1
+<Author: Orwell (автор)>
+>>> author1.author_tags                                           from library.utils import attach_generic                                                                                     attach_generic(Author, Tag, name='author_tags')                                                                attach_generic(Book, Tag, name='tags')                                                         author1 = Author.objects.first()
+>>> author1)                                                                   dir(a
+['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_column_name_clashes', '_check_composite_pk', '_check_constraints', '_check_db_table_comment', '_check_default_pk', '_check_field_name_clashes', '_check_fields', '_check_id_field', '_check_indexes', '_check_local_fields', '_check_long_column_names', '_check_m2m_through_same_relationship', '_check_managers', '_check_model', '_check_model_name_db_lookup_clashes', '_check_ordering', '_check_property_name_related_field_accessor_clashes', '_check_single_primary_key', '_check_swappable', '_check_unique_together', '_do_insert', '_do_update', '_get_FIELD_display', '_get_expr_references', '_get_field_expression_map', '_get_next_or_previous_by_FIELD', '_get_next_or_previous_in_order', '_get_pk_val', '_get_unique_checks', '_is_pk_set', '_meta', '_parse_save_params', '_perform_date_checks', '_perform_unique_checks', '_prepare_related_fields_for_save', '_save_parents', '_save_table', '_set_pk_val', '_state', '_validate_force_insert', 'adelete', 'arefresh_from_db', 'asave', 'bio', 'books', 'check', 'clean', 'clean_fields', 'date_error_message', 'delete', 'from_db', 'full_clean', 'get_constraints', 'get_deferred_fields', 'id', 'objects', 'pk', 'prepare_database_save', 'rating', 'refresh_from_db', 'save', 'save_base', 'serializable_value', 'unique_error_message', 'user', 'user_id', 'validate_constraints', 'validate_unique']
+>>>
+KeyboardInterrupt
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> from library.utils import attach_generic
+>>> author1 = Author.objects.first()
+>>> attach_generic(Author, Tag, name='author_tags')
+Added relation: Author.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>                                           uthor1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags)                                          dir(a
+['__class__', '__copy__', '__deepcopy__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_check_backend_specific_checks', '_check_choices', '_check_clashes', '_check_db_comment', '_check_db_default', '_check_db_index', '_check_deprecation_details', '_check_field_name', '_check_generic_foreign_key_existence', '_check_null_allowed_for_primary_keys', '_check_referencing_to_swapped_model', '_check_related_name_is_valid', '_check_related_query_name_is_valid', '_check_relation_model_exists', '_check_to_fields_composite_pk', '_check_to_fields_exist', '_check_unique_target', '_check_validators', '_choices', '_choices_is_value', '_clear_cached_class_lookups', '_db_default_expression', '_db_tablespace', '_description', '_error_messages', '_get_default', '_get_lookup', '_get_path_info_with_parent', '_is_matching_generic_foreign_key', '_limit_choices_to', '_related_name', '_related_query_name', '_unique', '_unregister_class_lookup', '_unregister_instance_lookup', '_unregister_lookup', '_validators', '_verbose_name', 'auto_created', 'auto_creation_counter', 'blank', 'bulk_related_objects', 'cache_name', 'cached_col', 'cast_db_type', 'check', 'choices', 'class_lookups', 'clean', 'clone', 'content_type_field_name', 'contribute_to_class', 'contribute_to_related_class', 'creation_counter', 'db_check', 'db_column', 'db_comment', 'db_default', 'db_index', 'db_parameters', 'db_returning', 'db_tablespace', 'db_type', 'db_type_parameters', 'db_type_suffix', 'deconstruct', 'default', 'default_error_messages', 'default_validators', 'delete_cached_value', 'description', 'descriptor_class', 'do_related_class', 'editable', 'empty_strings_allowed', 'empty_values', 'error_messages', 'flatchoices', 'for_concrete_model', 'foreign_related_fields', 'formfield', 'forward_related_accessor_class', 'from_fields', 'generated', 'get_attname', 'get_attname_column', 'get_cache_name', 'get_cached_value', 'get_choices', 'get_class_lookups', 'get_col', 'get_content_type', 'get_db_converters', 'get_db_prep_save', 'get_db_prep_value', 'get_default', 'get_extra_descriptor_filter', 'get_extra_restriction', 'get_filter_kwargs_for_object', 'get_foreign_related_value', 'get_forward_related_filter', 'get_instance_lookups', 'get_instance_value_for_fields', 'get_internal_type', 'get_joining_columns', 'get_joining_fields', 'get_limit_choices_to', 'get_local_related_value', 'get_lookup', 'get_lookups', 'get_path_info', 'get_pk_value_on_save', 'get_prep_value', 'get_reverse_joining_columns', 'get_reverse_joining_fields', 'get_reverse_path_info', 'get_reverse_related_filter', 'get_transform', 'has_db_default', 'has_default', 'help_text', 'hidden', 'is_cached', 'is_relation', 'local_related_fields', 'many_to_many', 'many_to_one', 'max_length', 'merge_dicts', 'mti_inherited', 'name', 'non_db_attrs', 'null', 'object_id_field_name', 'one_to_many', 'one_to_one', 'path_infos', 'pre_save', 'primary_key', 'register_class_lookup', 'register_instance_lookup', 'register_lookup', 'rel_class', 'rel_db_type', 'related_accessor_class', 'related_fields', 'related_model', 'related_query_name', 'remote_field', 'requires_unique_target', 'resolve_related_fields', 'reverse_path_infos', 'reverse_related_fields', 'run_validators', 'save_form_data', 'select_format', 'serialize', 'set_attributes_from_name', 'set_attributes_from_rel', 'set_cached_value', 'slice_expression', 'swappable', 'swappable_setting', 'system_check_deprecated_details', 'system_check_removed_details', 'target_field', 'to_fields', 'to_python', 'unique', 'unique_for_date', 'unique_for_month', 'unique_for_year', 'validate', 'validators', 'value_from_object', 'value_to_string', 'verbose_name']
+>>> dir(author1.author_tags)
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags.get_queryset()
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.author_tags                                           rel = attach_generic(Author, Tag, name='author_tags')
+Added relation: Author.author_tags
+>>> rel
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> from django.contrib.author_tags = GenericRelation('library.Tag',related_query_name='author')
+>>> author_tags
+>>> author_tags
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> from library import utils
+Added relation: Book.tags_set
+Added relation: Author.tags_set
+>>> from library.models import Author, Book
+>>> author1 = Author.objects.first()
+>>> author1
+<Author: Orwell (автор)>
+>>> author1.tags_set
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.tags_set.all()
+>>> author1.tags_set.all()                                           from library import utils
+>>> from library import utils
+>>> from library import utils                                           author1.tags_set
+<django.contrib.contenttypes.fields.GenericRelation>
+>>> author1.tags_set.all()                                           from library import utils
+>>>
+KeyboardInterrupt
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> from library import utils
+Added relation: Book.tags_set
+Added relation: Author.tags_set
+>>> author1 = Author.objects.first()
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+author1 = Author.objects.first()                                                                           from library.utils import get_tags
+Added relation: Book.tags_set
+Added relation: Author.tags_set
+>>> get_tags(author1)
+<QuerySet [<Tag: Awesome author - Orwell (автор)>]>
+>>> get_tags(author1)
+<QuerySet [<Tag: Awesome author - Orwell (автор)>, <Tag: Another tag - Orwell (автор)>]>
+>>> ^D
+(dj_env) ➜  test_proj git:(main) ✗ ./manage.py shell_plus
+>>> author1 = Author.objects.first()
+>>> from library.utils import get_tags
+Added relation: Book.tags_set
+Added relation: Author.tags_set
+>>> author1.tags_set
+<django.contrib.contenttypes.fields.create_generic_related_manager.<locals>.GenericRelatedObjectManager object at 0x10b94ca70>
+>>> author1.tags_set.all()
+<QuerySet [<Tag: Awesome author - Orwell (автор)>, <Tag: Another tag - Orwell (автор)>]>
+>>> author1.tags_set.all()
+<QuerySet [<Tag: Awesome author - Orwell (автор)>, <Tag: Another tag - Orwell (автор)>]>
+>>> book1 = Book.objects.first()
+>>> book1
+<Book: 1984 - Orwell (автор)>
+>>> book1.tags_set.all()
+<QuerySet [<Tag: fantasy - 1984 - Orwell (автор)>]>
+>>> book1
+<Book: 1984 - Orwell (автор)>
+>>> book1.tags_set.all()
+<QuerySet [<Tag: fantasy - 1984 - Orwell (автор)>, <Tag: Test - 1984 - Orwell (автор)>]>
+>>> from library.utils.>>> from library.utils import attach_generic
+>>> attach_generic(Book, Tag, name='book_tags')
+Added relation: Book.book_tags
+(<class 'library.models.Book'>, <django.contrib.contenttypes.fields.GenericRelation: book_tags>)
+>>> book1 = Book.objects.first()
+>>> book1.book_tags.all()
+<QuerySet [<Tag: fantasy - 1984 - Orwell (автор)>, <Tag: Test - 1984 - Orwell (автор)>]>
