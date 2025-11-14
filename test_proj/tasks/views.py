@@ -1,5 +1,7 @@
 from django.shortcuts import render, redirect, get_object_or_404
+from django.views.generic import  ListView, CreateView
 from django.contrib.auth.decorators import login_required, permission_required
+from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
 from .models import Task
 from .forms import TaskForm
 
@@ -11,6 +13,34 @@ def task_list(request):
     else:
         tasks = Task.objects.filter(user=request.user)
     return render(request, 'tasks/task_list.html', {'tasks': tasks})
+
+class TaskListView(LoginRequiredMixin, ListView):
+    model = Task
+    template_name = 'tasks/task_list.html'
+    context_object_name = 'tasks'
+    raise_exception = True
+    admin_only = False
+
+    def get_queryset(self):
+        if self.request.user.is_superuser and self.admin_only:
+            return Task.objects.all()
+        return Task.objects.filter(user=self.request.user)
+
+class AdminTaskView(TaskListView):
+    admin_only = True
+    can_edit = False
+    def get_context_data(self, *, object_list=None, **kwargs):
+        context = super().get_context_data()
+        context['can_edit'] = self.can_edit
+        return context
+
+class AdminFullPermissionsTaskView(AdminTaskView, PermissionRequiredMixin):
+    permission_required = 'accounts.can_edit_or_delete_task'
+    admin_only = True
+    can_edit = True
+
+class UserTaskView(TaskListView):
+    pass
 
 @login_required
 @permission_required('accounts.can_add_new_tasks', raise_exception=True)
